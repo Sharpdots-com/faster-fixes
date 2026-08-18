@@ -4,12 +4,13 @@ import {
   loadHexKeyFromEnv,
 } from "@/utils/crypto/aes-gcm";
 
-const key = loadHexKeyFromEnv("SLACK_TOKEN_ENCRYPTION_KEY");
-
 export function encryptSlackToken(plain: string): string {
-  return encryptWithKey(plain, key);
+  return encryptWithKey(plain, loadHexKeyFromEnv("SLACK_TOKEN_ENCRYPTION_KEY"));
 }
 
 export function decryptSlackToken(payload: string): string {
-  return decryptWithKey(payload, key);
+  return decryptWithKey(
+    payload,
+    loadHexKeyFromEnv("SLACK_TOKEN_ENCRYPTION_KEY"),
+  );
 }
