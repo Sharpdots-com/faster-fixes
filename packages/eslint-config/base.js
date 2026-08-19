@@ -27,6 +27,9 @@ export const config = [
     },
   },
   {
-    ignores: ["dist/**"],
+    // Build and documentation generators own these directories. Linting their
+    // output obscures actionable source warnings and makes results depend on
+    // which commands happened to run first in a workspace.
+    ignores: ["**/dist/**", "**/.next/**", "**/.source/**"],
   },
 ]
