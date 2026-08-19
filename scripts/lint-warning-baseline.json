@@ -1,0 +1,32 @@
+{
+  "standard": {
+    "apps/web": {
+      "@next/next/no-html-link-for-pages": 1,
+      "@next/next/no-img-element": 2,
+      "@typescript-eslint/no-explicit-any": 11,
+      "@typescript-eslint/no-unused-vars": 13,
+      "react-hooks/exhaustive-deps": 1,
+      "react/no-unescaped-entities": 1,
+      "turbo/no-undeclared-env-vars": 15
+    },
+    "packages/mcp": {},
+    "packages/ui": {},
+    "packages/widget-core": {},
+    "packages/widget-react": {}
+  },
+  "agent": {
+    "apps/web": {
+      "@next/next/no-html-link-for-pages": 1,
+      "@next/next/no-img-element": 2,
+      "@typescript-eslint/no-explicit-any": 11,
+      "@typescript-eslint/no-unused-vars": 13,
+      "local/no-raw-tailwind-colors": 88,
+      "local/require-schema-conventions": 28,
+      "local/require-trpc-output-type": 18,
+      "local/require-use-client-suffix": 11,
+      "react-hooks/exhaustive-deps": 1,
+      "react/no-unescaped-entities": 1,
+      "turbo/no-undeclared-env-vars": 15
+    }
+  }
+}
