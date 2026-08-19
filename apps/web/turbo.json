@@ -24,6 +24,7 @@
 
         "PLUNK_SECRET_KEY",
         "RESEND_API_KEY",
+        "MAIL_FROM",
         "RESEND_SEGMENT_ID",
 
         "STORAGE_REGION",
