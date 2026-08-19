@@ -18,7 +18,12 @@ function isNeonConnection(url: string): boolean {
 // PostgreSQL adapter even though NODE_ENV is "production".
 const adapter = isNeonConnection(connectionString)
   ? new PrismaNeon({ connectionString })
-  : new PrismaPg({ connectionString });
+  : new PrismaPg({
+      connectionString,
+      ...(process.env.DATABASE_SSL === "true" && {
+        ssl: { rejectUnauthorized: false },
+      }),
+    });
 
 const prisma = new PrismaClient({ adapter });
 

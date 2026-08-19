@@ -27,7 +27,7 @@ The root `Procfile` declares:
 
 Set the variables documented in `apps/web/.env.example`, including:
 
-- `DOMAIN_NAME`, `BASE_URL`, `DATABASE_URL`
+- `DOMAIN_NAME`, `BASE_URL`, `DATABASE_URL`, `DATABASE_SSL=true`
 - `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`
 - `STORAGE_REGION`, `STORAGE_BUCKET_NAME`, `NEXT_PUBLIC_STORAGE_BASE_URL`
 - `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`
