@@ -55,12 +55,13 @@ R2_ACCESS_KEY_ID="..."
 R2_SECRET_ACCESS_KEY="..."
 
 # Inngest (required in production)
-INNGEST_EVENT_KEY="..."
-INNGEST_SIGNING_KEY="..."
+INNGEST_EVENT_KEY="..." # Optional: required only for background integrations
+INNGEST_SIGNING_KEY="..." # Optional: required only for background integrations
 
 # Transactional email — required for sign-up confirmations and password resets.
 # Use either Resend or Plunk.
 RESEND_API_KEY="re_..."
+MAIL_FROM="FasterFixes <feedback@your-verified-domain.com>"
 # PLUNK_SECRET_KEY="sk_..."
 
 # Widget API (points clients' widgets at your instance)

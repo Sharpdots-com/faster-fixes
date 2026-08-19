@@ -13,9 +13,9 @@ export type TokenCipher = {
 // each Tracker integration (Linear, Jira, …) gets encrypt/decrypt bound to its
 // own key without re-loading or re-validating the key itself. See ADR 0003.
 export function createTokenCipher(envVarName: string): TokenCipher {
-  const key = loadHexKeyFromEnv(envVarName);
   return {
-    encrypt: (plain) => encryptWithKey(plain, key),
-    decrypt: (payload) => decryptWithKey(payload, key),
+    encrypt: (plain) => encryptWithKey(plain, loadHexKeyFromEnv(envVarName)),
+    decrypt: (payload) =>
+      decryptWithKey(payload, loadHexKeyFromEnv(envVarName)),
   };
 }
